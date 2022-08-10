@@ -10,7 +10,7 @@ Para que no tengas problemas en este y próximos cursos deberás descargar [WSL 
 
 La diferencia entre WSL y WSL2 es la compatibilidad con la versión de Windows.
 
-Luego, les recomendamos que instalen, desde Microsoft Store, algún lanzamiento de Ubuntu desde la versión 18.04 para utilizarlo como consola.
+Luego, les recomendamos que instalen, desde Microsoft Store, algún lanzamiento de Ubuntu desde la versión 18.04 para utilizarlo como consola, [esta por ejemplo](https://www.microsoft.com/store/productId/9N6SVWS3RX71).
 
 De ahora en adelante, al referirnos a "la consola" o "el terminal", aquellos utilizando Windows deben utilizar la consola de Ubuntu.
 
