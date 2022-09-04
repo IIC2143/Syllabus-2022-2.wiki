@@ -28,7 +28,7 @@ Si no saben cómo hacerlo, no se preocupen, acá les dejamos una configuración 
 
 En la raiz del proyecto deberán crear un archivo llamado `.rubocop.yml` y agregar lo siguiente:
 
-```
+```yml
 #  Este es un archivo de rubocop simple donde se deshabilitan
 # muchas de las reglas que suele checkear rubocop, para dejar
 # una base simple y se tengan que preocupar solo de ciertos "cops"
