@@ -16,7 +16,7 @@ bundle install
 ```
 
 Otra alternativa es simplemente ejecutar:
-```bash
+```sh
 gem install rubocop
 ```
 
